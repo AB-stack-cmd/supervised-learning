@@ -30,6 +30,7 @@ class DecisionTree:
         for c in counts.values():
             prob = c / len(y)
             impurity -= prob ** 2
+            print("impurity :",impurity)
         return impurity
 
     # 🔍 Best split
