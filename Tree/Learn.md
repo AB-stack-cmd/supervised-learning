@@ -7,6 +7,8 @@ if more knowledge of output such as 80% yes 20% no less Entropy
 
 else Vice versa
 
+Information gain : Ep - ws * Ec
+
 
 
 # Hyper pareameters of decision tree and random forest
@@ -16,6 +18,7 @@ else Vice versa
 .min_samples_lead : minimun number of sampes required to be at a leaf node
 .criterion : the function use to measured the quality of split
 
+. Best split is choosen by when entropy or gini is 0
 
 # Diagram of decision tree
 
@@ -52,10 +55,13 @@ else Vice versa
           └──────────────────┘                  └──────────────────┘
 
 
+# on tree spit decides on the probability of output
 
 # Random forest
 
 Bunch of decision trees determined the output in true and false
+
+Mulitple tree with different condition to train differently
 
 * Tree 1
 
@@ -107,3 +113,8 @@ Bunch of decision trees determined the output in true and false
             VOTING (MODE)
                 │
             FINAL OUTPUT = 1
+
+
+
+   # Layer
+   data -> split -> Gini -> Best split -> Tree -> forest -> Prediction
